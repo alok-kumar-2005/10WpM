@@ -114,7 +114,7 @@ The interface uses an animated typing-themed background, smooth transitions, liv
 Clone the repository and install both applications:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/alok-kumar-2005/10WpM.git
 cd 10WpM
 
 cd backend
